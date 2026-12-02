@@ -2,3 +2,4 @@
 {"job":"llm-e2e","run_id":"circleci-94118","verdict":"report-only","regressions":[],"checked_at":"2026-11-27T03:27:13.127Z"}
 {"job":"llm-e2e","run_id":"circleci-95724","verdict":"report-only","regressions":[],"checked_at":"2026-11-28T03:31:49.147Z"}
 {"job":"llm-e2e","run_id":"circleci-97567","verdict":"ok","regressions":[],"checked_at":"2026-11-30T06:40:13.172Z"}
+{"job":"llm-e2e","run_id":"circleci-99862","verdict":"regressed","regressions":[{"metric":"llm.js_model.latency_ms.max","params":{"model":"qwen3.8-27b-ud-q4_k_m"},"value":16731,"median":8726.5,"reasons":["1.92x above the median 8727 ms of 4 runs (limit 1.5x)"]}],"checked_at":"2026-12-02T04:12:12.064Z"}
