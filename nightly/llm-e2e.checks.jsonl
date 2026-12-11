@@ -12,3 +12,4 @@
 {"job":"llm-e2e","run_id":"circleci-113703","verdict":"regressed","regressions":[{"metric":"test.rust.perspectives_flow_context_real_llm_e2e_semantic_check_no_withholds_proposal_real_llm.duration","params":{"model":"qwen3.8-27b-ud-q4_k_m"},"value":86.9,"median":24.8,"reasons":["3.5x above the median 24.8 s of 5 runs (limit 2x)"]}],"checked_at":"2026-12-08T03:31:06.926Z"}
 {"job":"llm-e2e","run_id":"circleci-116846","verdict":"ok","regressions":[],"checked_at":"2026-12-09T04:12:27.134Z"}
 {"job":"llm-e2e","run_id":"circleci-118842","verdict":"ok","regressions":[],"checked_at":"2026-12-10T04:16:04.385Z"}
+{"job":"llm-e2e","run_id":"circleci-120410","verdict":"ok","regressions":[],"checked_at":"2026-12-11T03:46:46.279Z"}
