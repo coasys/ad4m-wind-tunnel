@@ -13,3 +13,4 @@
 {"job":"integration-tests-sfu","run_id":"circleci-116837","verdict":"ok","regressions":[],"checked_at":"2026-12-09T03:33:13.472Z"}
 {"job":"integration-tests-sfu","run_id":"circleci-118848","verdict":"ok","regressions":[],"checked_at":"2026-12-10T03:38:23.769Z"}
 {"job":"integration-tests-sfu","run_id":"circleci-120435","verdict":"ok","regressions":[],"checked_at":"2026-12-11T03:26:05.481Z"}
+{"job":"integration-tests-sfu","run_id":"circleci-121215","verdict":"ok","regressions":[],"checked_at":"2026-12-12T03:16:01.326Z"}
