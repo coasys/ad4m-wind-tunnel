@@ -7,3 +7,4 @@
 {"job":"integration-tests-sfu-capacity","run_id":"circleci-116840","verdict":"ok","regressions":[],"checked_at":"2026-12-09T03:15:46.250Z"}
 {"job":"integration-tests-sfu-capacity","run_id":"circleci-118837","verdict":"ok","regressions":[],"checked_at":"2026-12-10T03:27:16.742Z"}
 {"job":"integration-tests-sfu-capacity","run_id":"circleci-120429","verdict":"ok","regressions":[],"checked_at":"2026-12-11T03:06:52.271Z"}
+{"job":"integration-tests-sfu-capacity","run_id":"circleci-121209","verdict":"ok","regressions":[],"checked_at":"2026-12-12T03:07:28.505Z"}
