@@ -14,3 +14,4 @@
 {"job":"llm-e2e","run_id":"circleci-118842","verdict":"ok","regressions":[],"checked_at":"2026-12-10T04:16:04.385Z"}
 {"job":"llm-e2e","run_id":"circleci-120410","verdict":"ok","regressions":[],"checked_at":"2026-12-11T03:46:46.279Z"}
 {"job":"llm-e2e","run_id":"circleci-121221","verdict":"ok","regressions":[],"checked_at":"2026-12-12T03:44:26.969Z"}
+{"job":"llm-e2e","run_id":"circleci-122724","verdict":"regressed","regressions":[{"metric":"llm.js_model.latency_ms.max","params":{"model":"qwen3.8-27b-ud-q4_k_m"},"value":31523,"median":8307,"reasons":["3.79x above the median 8307 ms of 7 runs (limit 3x)"]}],"checked_at":"2026-12-13T03:47:10.437Z"}
