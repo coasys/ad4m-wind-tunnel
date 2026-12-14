@@ -10,3 +10,4 @@
 {"job":"integration-tests-sfu-capacity","run_id":"circleci-121209","verdict":"ok","regressions":[],"checked_at":"2026-12-12T03:07:28.505Z"}
 {"job":"integration-tests-sfu-capacity","run_id":"circleci-122709","verdict":"ok","regressions":[],"checked_at":"2026-12-13T03:20:02.251Z"}
 {"job":"integration-tests-sfu-capacity","run_id":"circleci-123888","verdict":"regressed","regressions":[{"metric":"sfu_capacity.cpu_ms_per_kdatagram","params":{"participants":8,"video":"320x240"},"value":21.632969157018234,"median":16.557026586397864,"reasons":["1.31x above the median 16.6 ms of 7 runs (limit 1.2x)"]}],"checked_at":"2026-12-14T03:12:54.859Z"}
+{"job":"integration-tests-sfu-capacity","run_id":"circleci-123894","verdict":"ok","regressions":[],"checked_at":"2026-12-14T05:05:31.471Z"}
