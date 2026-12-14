@@ -9,3 +9,4 @@
 {"job":"link-scale","run_id":"circleci-120514","verdict":"ok","regressions":[],"checked_at":"2026-12-11T05:25:31.176Z"}
 {"job":"link-scale","run_id":"circleci-121214","verdict":"ok","regressions":[],"checked_at":"2026-12-12T03:12:20.257Z"}
 {"job":"link-scale","run_id":"circleci-122708","verdict":"ok","regressions":[],"checked_at":"2026-12-13T03:17:29.378Z"}
+{"job":"link-scale","run_id":"circleci-123866","verdict":"ok","regressions":[],"checked_at":"2026-12-14T03:11:42.542Z"}
