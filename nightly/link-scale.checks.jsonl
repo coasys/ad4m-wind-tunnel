@@ -11,3 +11,4 @@
 {"job":"link-scale","run_id":"circleci-122708","verdict":"ok","regressions":[],"checked_at":"2026-12-13T03:17:29.378Z"}
 {"job":"link-scale","run_id":"circleci-123866","verdict":"ok","regressions":[],"checked_at":"2026-12-14T03:11:42.542Z"}
 {"job":"link-scale","run_id":"circleci-124881","verdict":"ok","regressions":[],"checked_at":"2026-12-15T03:11:41.229Z"}
+{"job":"link-scale","run_id":"circleci-125650","verdict":"ok","regressions":[],"checked_at":"2026-12-16T03:25:49.080Z"}
