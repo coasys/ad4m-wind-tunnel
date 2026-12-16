@@ -20,3 +20,4 @@
 {"job":"agent-scale","run_id":"circleci-122767","verdict":"regressed","regressions":[{"metric":"agent_scale.idle.cpu_pct.growth_10_100","params":{"from":10,"to":100,"links":200},"value":41.76923076923077,"median":24.60869565217391,"reasons":["1.7x above the median 24.6 ratio of 5 runs (limit 1.5x)"]}],"checked_at":"2026-12-13T05:07:25.871Z"}
 {"job":"agent-scale","run_id":"circleci-123891","verdict":"regressed","regressions":[{"metric":"agent_scale.idle.cpu_pct.growth_10_100","params":{"from":10,"to":100,"links":200},"value":42.76923076923077,"median":24.60869565217391,"reasons":["1.74x above the median 24.6 ratio of 5 runs (limit 1.5x)"]}],"checked_at":"2026-12-14T03:07:20.396Z"}
 {"job":"agent-scale","run_id":"circleci-124886","verdict":"ok","regressions":[],"checked_at":"2026-12-15T03:07:46.705Z"}
+{"job":"agent-scale","run_id":"circleci-125665","verdict":"ok","regressions":[],"checked_at":"2026-12-16T03:26:38.433Z"}
