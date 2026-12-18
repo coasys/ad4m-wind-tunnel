@@ -10,3 +10,4 @@
 {"job":"feed-scale","run_id":"circleci-122712","verdict":"regressed","regressions":[{"metric":"feed.newest_page.failures","params":{"messages":1000000,"loads":5},"value":5,"median":null,"reasons":["above the ceiling 0 count"]},{"metric":"executor.feed_query.failures","params":{"messages":1000000,"loads":5},"value":5,"median":null,"reasons":["above the ceiling 0 count"]}],"checked_at":"2026-12-13T03:20:36.722Z"}
 {"job":"feed-scale","run_id":"circleci-123867","verdict":"report-only","regressions":[],"checked_at":"2026-12-14T03:35:36.071Z"}
 {"job":"feed-scale","run_id":"circleci-123916","verdict":"report-only","regressions":[],"checked_at":"2026-12-14T05:15:48.991Z"}
+{"job":"feed-scale","run_id":"circleci-130015","verdict":"report-only","regressions":[],"checked_at":"2026-12-18T17:01:01.216Z"}
