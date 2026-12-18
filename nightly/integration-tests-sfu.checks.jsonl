@@ -24,3 +24,4 @@
 {"job":"integration-tests-sfu","run_id":"circleci-128940","verdict":"regressed","regressions":[{"metric":"sfu.s2-sfu.sample.s2_cascade_join_window","params":{},"value":20984,"median":13961,"reasons":["1.5x above the median 13961 ms of 7 runs (limit 1.5x)"]}],"checked_at":"2026-12-18T00:12:22.125Z"}
 {"job":"integration-tests-sfu","run_id":"circleci-129250","verdict":"ok","regressions":[],"checked_at":"2026-12-18T03:11:29.156Z"}
 {"job":"integration-tests-sfu","run_id":"circleci-129287","verdict":"ok","regressions":[],"checked_at":"2026-12-18T03:33:28.580Z"}
+{"job":"integration-tests-sfu","run_id":"circleci-129710","verdict":"ok","regressions":[],"checked_at":"2026-12-18T06:16:48.844Z"}
