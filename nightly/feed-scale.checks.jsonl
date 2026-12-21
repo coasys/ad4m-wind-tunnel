@@ -27,3 +27,4 @@
 {"job":"feed-scale","run_id":"circleci-136449","verdict":"regressed","regressions":[{"metric":"feed.older_page.max","params":{"messages":1000000},"value":14995,"median":8509,"reasons":["1.76x above the median 8509 ms of 7 runs (limit 1.5x)"]},{"metric":"executor.feed_other_queries.max","params":{"messages":1000000},"value":14968.7,"median":8493.3,"reasons":["1.76x above the median 8493 ms of 7 runs (limit 1.5x)"]}],"checked_at":"2026-12-21T07:01:01.555Z"}
 {"job":"feed-scale","run_id":"circleci-136846","verdict":"ok","regressions":[],"checked_at":"2026-12-21T09:25:02.481Z"}
 {"job":"feed-scale","run_id":"circleci-137445","verdict":"ok","regressions":[],"checked_at":"2026-12-21T13:44:22.927Z"}
+{"job":"feed-scale","run_id":"circleci-137505","verdict":"ok","regressions":[],"checked_at":"2026-12-21T14:24:32.282Z"}
